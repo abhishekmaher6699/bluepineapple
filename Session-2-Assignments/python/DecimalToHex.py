@@ -9,6 +9,8 @@ def convertToHex(n):
         n = n // 16
     return hexadecimal
 
+    # print(f"hexadecimal of {n} is {n:x}")
+
 def main():
     num = int(input("Enter a decimal number: "))
     hexadecimal = convertToHex(num)

@@ -6,8 +6,6 @@ int main()
     int num;
     scanf("%d", &num);
         
-    // Octal conversion
-    
     char digits[16] = "0123456789ABCDEF";
     
     char hexadecimal[16] = "";

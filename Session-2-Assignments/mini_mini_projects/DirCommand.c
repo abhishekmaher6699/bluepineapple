@@ -1,5 +1,3 @@
-// Not finished yet
-
 #include <stdio.h>
 #include <string.h>
 #include <dirent.h>
@@ -67,6 +65,7 @@ void read_command(char command[], char history[][100], int history_count, int si
                 index = strlen(command);
 
                 printf("\rEnter command: %-100s", command);
+                printf("\rEnter command: %s", command);
 
             }
             else if (key == 80 && history_index < history_count) {
@@ -81,6 +80,7 @@ void read_command(char command[], char history[][100], int history_count, int si
                 index = strlen(command);
 
                 printf("\rEnter command: %-100s", command);
+                printf("\rEnter command: %s", command);
                 
             }
             continue;
