@@ -68,6 +68,7 @@ void read_command(char command[], char history[][100], int history_count, int si
                 printf("\rEnter command: %s", command);
 
             }
+            
             else if (key == 80 && history_index < history_count) {
                 history_index++;
 

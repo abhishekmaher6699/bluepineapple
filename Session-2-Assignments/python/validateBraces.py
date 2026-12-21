@@ -1,28 +1,36 @@
-syntax = '''
-    if (a > b) { 
-    return a; 
-    } else { 
-    return b;
+syntax = ''' if (a > b) {
+    return a;
+    } else {
+      return b;
 }'''
 
 def validateBraces(string):
 
   stack = []
+  line = 1
 
   for i in string:
-    if i in "{}":
-        if not stack:
-            stack.append(i)
-        else:
-            if i == "}" and stack[-1] == "{":
-                stack.pop()
-            else:
-                stack.append(i)
+    if i == "\n":
+       line += 1
+       continue
 
-  return not stack
+    if i == "{":
+      stack.append((i, line))
+
+    elif i == "}":
+      
+      if not stack:
+        return [(i, line)]
+
+      if stack[-1][0] == "{":
+        stack.pop()
+
+      
+  return stack
 
 res = validateBraces(syntax)
-if res:
+
+if res == []:
   print("Syntax is valid")
 else:
-  print("Syntax is not valid")
+  print(f"Syntax is not valid. Error at line: {res[0][1]}")

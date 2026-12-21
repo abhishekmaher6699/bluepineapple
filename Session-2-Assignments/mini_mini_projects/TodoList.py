@@ -84,6 +84,7 @@ def view_tasks(tasks):
         print(f"Priority: {task['priority']}")
         print(f"Status: {status}")
 
+
 def complete_task(tasks):
 
     task_id = int(input("Enter task ID: "))
@@ -95,12 +96,12 @@ def complete_task(tasks):
             task["completed"] = True
             save_tasks(tasks)
 
-            print("Task marked as completed!")
+            print("Task marked as completed")
 
             print(task)
             return
 
-    print("Task not found!")
+    print("Task not found")
 
 def delete_task(tasks):
 
@@ -113,10 +114,10 @@ def delete_task(tasks):
             tasks.remove(task)
             save_tasks(tasks)
 
-            print("Task deleted successfully!")
+            print("Task deleted successfully")
             return
 
-    print("Task not found!")
+    print("Task not found")
 
 
 
@@ -125,7 +126,7 @@ def edit_task(tasks):
     try:
         task_id = int(input("Enter task ID: "))
     except ValueError:
-        print("Invalid ID!")
+        print("Invalid ID")
         return
 
     task = None
