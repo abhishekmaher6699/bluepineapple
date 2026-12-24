@@ -1,3 +1,5 @@
+// Visualizer for Merge Sort
+
 #include<stdio.h>
 #include <windows.h>
 
